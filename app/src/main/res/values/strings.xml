@@ -1,0 +1,28 @@
+<!--
+  ~ Copyright (C) 2023 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     https://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<resources>
+    <string name="app_name">Affirmations</string>
+    <string name="affirmation1">Soy fuerte.</string>
+    <string name="affirmation2">Creo en mí misma.</string>
+    <string name="affirmation3">Cada día es una nueva oportunidad para crecer y ser una mejor versión de mí misma.</string>
+    <string name="affirmation4">Cada desafío en mi vida es una oportunidad para aprender.</string>
+    <string name="affirmation5">Tengo mucho por lo cual estar agradecida.</string>
+    <string name="affirmation6">Cosas buenas siempre llegan a mi vida.</string>
+    <string name="affirmation7">Nuevas oportunidades me esperan en cada giro.</string>
+    <string name="affirmation8">Tengo el valor de seguir mi corazón.</string>
+    <string name="affirmation9">Las cosas sucederán en el momento justo.</string>
+    <string name="affirmation10">Estaré presente en todos los momentos que este día traiga.</string>
+</resources>
